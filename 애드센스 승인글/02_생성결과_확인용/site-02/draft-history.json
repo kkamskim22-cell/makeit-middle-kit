@@ -822,7 +822,7 @@
       4,
       54
     ],
-    "createdAt": "2026-11-27T08:55:17.661Z"
+    "createdAt": "2026-11-29T07:47:18.573Z"
   },
   {
     "ok": true,
@@ -837,6 +837,36 @@
       8,
       9
     ],
-    "createdAt": "2026-11-27T08:55:17.661Z"
+    "createdAt": "2026-11-29T07:47:18.573Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "고령사회에서 손자녀가 조부모에게 요즘 유행하는 줄임말을 설명하는 과정",
+    "postId": 4604,
+    "status": "draft",
+    "slug": "grandchildren-explain-slang-to-grandparents",
+    "categoryId": 10,
+    "parentCategoryId": 8,
+    "categoryIds": [
+      8,
+      10
+    ],
+    "createdAt": "2026-11-29T07:48:26.510Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "고령사회에서 가족이 집안의 계절별 정리 일정을 조율하는 과정",
+    "postId": 4606,
+    "status": "draft",
+    "slug": "family-seasonal-home-organization-schedule",
+    "categoryId": 11,
+    "parentCategoryId": 8,
+    "categoryIds": [
+      8,
+      11
+    ],
+    "createdAt": "2026-11-29T07:48:26.510Z"
   }
 ]

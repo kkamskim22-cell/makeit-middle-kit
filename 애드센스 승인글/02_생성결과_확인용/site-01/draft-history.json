@@ -792,7 +792,7 @@
       21,
       24
     ],
-    "createdAt": "2026-11-28T04:34:27.478Z"
+    "createdAt": "2026-11-29T03:30:20.407Z"
   },
   {
     "ok": true,
@@ -807,6 +807,36 @@
       21,
       23
     ],
-    "createdAt": "2026-11-28T04:34:27.478Z"
+    "createdAt": "2026-11-29T03:30:20.407Z"
+  },
+  {
+    "ok": true,
+    "site": 1,
+    "title": "디지털 메모의 파일 이름에 날짜와 주제를 함께 쓰는 기준",
+    "postId": 2680,
+    "status": "draft",
+    "slug": "date-and-topic-file-naming-guidelines",
+    "categoryId": 22,
+    "parentCategoryId": 21,
+    "categoryIds": [
+      21,
+      22
+    ],
+    "createdAt": "2026-11-29T03:31:40.249Z"
+  },
+  {
+    "ok": true,
+    "site": 1,
+    "title": "장기간 사용하지 않은 기록 양식을 계속 유지할지 판단하기",
+    "postId": 2682,
+    "status": "draft",
+    "slug": "keep-or-retire-unused-record-form",
+    "categoryId": 24,
+    "parentCategoryId": 21,
+    "categoryIds": [
+      21,
+      24
+    ],
+    "createdAt": "2026-11-29T03:31:40.249Z"
   }
 ]

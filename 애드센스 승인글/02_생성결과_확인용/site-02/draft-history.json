@@ -852,7 +852,7 @@
       8,
       10
     ],
-    "createdAt": "2026-11-29T07:48:26.510Z"
+    "createdAt": "2026-11-30T08:48:12.282Z"
   },
   {
     "ok": true,
@@ -867,6 +867,36 @@
       8,
       11
     ],
-    "createdAt": "2026-11-29T07:48:26.510Z"
+    "createdAt": "2026-11-30T08:48:12.282Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "고령사회에서 퇴직자가 과거 업무 도구를 정리하며 경험하는 생활 변화",
+    "postId": 4612,
+    "status": "draft",
+    "slug": "retiree-life-changes-after-clearing-work-tools",
+    "categoryId": 56,
+    "parentCategoryId": 55,
+    "categoryIds": [
+      55,
+      56
+    ],
+    "createdAt": "2026-11-30T08:49:28.615Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "고령사회에서 전자문서와 종이문서를 선호하는 세대별 이유",
+    "postId": 4614,
+    "status": "draft",
+    "slug": "generation-reasons-for-digital-and-paper-documents",
+    "categoryId": 62,
+    "parentCategoryId": 55,
+    "categoryIds": [
+      55,
+      62
+    ],
+    "createdAt": "2026-11-30T08:49:28.615Z"
   }
 ]

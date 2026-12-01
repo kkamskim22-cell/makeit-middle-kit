@@ -882,7 +882,7 @@
       55,
       56
     ],
-    "createdAt": "2026-11-30T08:49:28.615Z"
+    "createdAt": "2026-12-01T16:22:48.518Z"
   },
   {
     "ok": true,
@@ -897,6 +897,36 @@
       55,
       62
     ],
-    "createdAt": "2026-11-30T08:49:28.615Z"
+    "createdAt": "2026-12-01T16:22:48.518Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "고령사회에서 세대별 지역 산책 코스를 선택하는 방식이 다른 이유",
+    "postId": 4616,
+    "status": "draft",
+    "slug": "why-generations-choose-local-walking-routes-differently",
+    "categoryId": 57,
+    "parentCategoryId": 55,
+    "categoryIds": [
+      55,
+      57
+    ],
+    "createdAt": "2026-12-01T16:24:13.644Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "주민자치 활동에서 연령대별 참여 방식이 달라지는 이유",
+    "postId": 4618,
+    "status": "draft",
+    "slug": "age-differences-in-community-participation",
+    "categoryId": 17,
+    "parentCategoryId": 16,
+    "categoryIds": [
+      16,
+      17
+    ],
+    "createdAt": "2026-12-01T16:24:13.644Z"
   }
 ]

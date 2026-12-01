@@ -852,7 +852,7 @@
       5,
       7
     ],
-    "createdAt": "2026-11-30T03:59:04.102Z"
+    "createdAt": "2026-12-01T11:31:10.543Z"
   },
   {
     "ok": true,
@@ -867,6 +867,36 @@
       13,
       15
     ],
-    "createdAt": "2026-11-30T03:59:04.102Z"
+    "createdAt": "2026-12-01T11:31:10.543Z"
+  },
+  {
+    "ok": true,
+    "site": 1,
+    "title": "새로운 취미를 배우며 시행착오를 기록하는 방법",
+    "postId": 2688,
+    "status": "draft",
+    "slug": "how-to-track-learning-mistakes",
+    "categoryId": 14,
+    "parentCategoryId": 13,
+    "categoryIds": [
+      13,
+      14
+    ],
+    "createdAt": "2026-12-01T11:32:39.228Z"
+  },
+  {
+    "ok": true,
+    "site": 1,
+    "title": "반복되는 업무 오류를 재발 방지 메모로 정리하는 방법",
+    "postId": 2690,
+    "status": "draft",
+    "slug": "prevent-repeated-work-errors",
+    "categoryId": 16,
+    "parentCategoryId": 13,
+    "categoryIds": [
+      13,
+      16
+    ],
+    "createdAt": "2026-12-01T11:32:39.228Z"
   }
 ]

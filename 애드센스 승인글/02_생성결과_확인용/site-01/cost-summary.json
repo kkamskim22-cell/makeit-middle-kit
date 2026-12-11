@@ -1,7 +1,7 @@
 {
   "site": 1,
   "model": "gpt-5.4-mini",
-  "imageModel": "gpt-image-1-mini",
+  "imageModel": "gpt-image-1",
   "imageQuality": "low",
   "imageSize": "1536x1024",
   "success": 0,

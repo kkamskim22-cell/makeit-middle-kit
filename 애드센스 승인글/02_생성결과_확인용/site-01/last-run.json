@@ -3,12 +3,12 @@
     "site": 1,
     "title": "같은 사건을 여러 번 기록한 메모를 정리하는 실습",
     "ok": false,
-    "error": "OpenAI 대표이미지 생성 실패: The model 'gpt-image-1-mini' does not exist."
+    "error": "OpenAI 대표이미지 생성 실패: The model 'gpt-image-1' does not exist."
   },
   {
     "site": 1,
-    "title": "결정을 미루는 이유를 항목별로 분리하는 생각 정리 실습",
+    "title": "손글씨 메모를 사진으로 보관할 때 파일 이름을 정하는 방법",
     "ok": false,
-    "error": "OpenAI 대표이미지 생성 실패: The model 'gpt-image-1-mini' does not exist."
+    "error": "OpenAI 대표이미지 생성 실패: The model 'gpt-image-1' does not exist."
   }
 ]

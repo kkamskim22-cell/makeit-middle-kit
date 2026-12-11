@@ -42,6 +42,7 @@ jobs:
         env:
           MAKEIT_MIDDLE_LICENSE: ${{ secrets.MAKEIT_MIDDLE_LICENSE }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          IMAGE_MODEL: gpt-image-1
           ADSENSE_SITE_01_URL: ${{ secrets.ADSENSE_SITE_01_URL }}
           ADSENSE_SITE_01_USER: ${{ secrets.ADSENSE_SITE_01_USER }}
           ADSENSE_SITE_01_APP_PASSWORD: ${{ secrets.ADSENSE_SITE_01_APP_PASSWORD }}

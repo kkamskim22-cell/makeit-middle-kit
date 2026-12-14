@@ -1,7 +1,12 @@
 name: 사이트 2 매일 임시글 생성
 
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "생성할 임시글 수"
+        required: true
+        default: "2"
   schedule:
     # GitHub Actions cron은 UTC 기준입니다. 00:30 UTC = 09:30 Asia/Seoul.
     - cron: "30 0 * * *"
@@ -39,7 +44,9 @@ jobs:
       - name: 사이트 2 일일 생성 개수 결정
         shell: bash
         run: |
-          if [ "$(TZ=Asia/Seoul date +%F)" \< "2026-11-07" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "DRAFT_LIMIT=${{ inputs.limit }}" >> "$GITHUB_ENV"
+          elif [ "$(TZ=Asia/Seoul date +%F)" \< "2026-11-07" ]; then
             echo "DRAFT_LIMIT=1" >> "$GITHUB_ENV"
           else
             echo "DRAFT_LIMIT=2" >> "$GITHUB_ENV"

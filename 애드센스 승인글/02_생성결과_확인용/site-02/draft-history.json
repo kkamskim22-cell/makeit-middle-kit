@@ -942,7 +942,7 @@
       16,
       63
     ],
-    "createdAt": "2026-12-14T04:54:45.105Z"
+    "createdAt": "2026-12-14T05:18:51.699Z"
   },
   {
     "ok": true,
@@ -957,6 +957,51 @@
       16,
       19
     ],
-    "createdAt": "2026-12-14T04:54:45.105Z"
+    "createdAt": "2026-12-14T05:18:51.700Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "부모와 성인 자녀의 독립적인 생활을 지원하는 가족 소통 원칙",
+    "postId": 5358,
+    "status": "draft",
+    "slug": "family-communication-for-independent-living",
+    "categoryId": 66,
+    "parentCategoryId": 20,
+    "categoryIds": [
+      20,
+      66
+    ],
+    "createdAt": "2026-12-14T05:20:59.707Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "세대가 함께하는 생활기술 교환 모임의 운영 방법",
+    "postId": 5360,
+    "status": "draft",
+    "slug": "intergenerational-skill-sharing-meetings",
+    "categoryId": 22,
+    "parentCategoryId": 20,
+    "categoryIds": [
+      20,
+      22
+    ],
+    "createdAt": "2026-12-14T05:20:59.707Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "미래의 공동생활 공간에서 세대별 이용 편의를 고려하는 방법",
+    "postId": 5362,
+    "status": "draft",
+    "slug": "inclusive-design-for-shared-living-spaces",
+    "categoryId": 67,
+    "parentCategoryId": 20,
+    "categoryIds": [
+      20,
+      67
+    ],
+    "createdAt": "2026-12-14T05:20:59.707Z"
   }
 ]

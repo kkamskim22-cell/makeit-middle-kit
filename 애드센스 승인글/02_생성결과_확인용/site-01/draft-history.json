@@ -898,5 +898,35 @@
       16
     ],
     "createdAt": "2026-12-02T18:00:17.967Z"
+  },
+  {
+    "ok": true,
+    "site": 1,
+    "title": "같은 사건을 여러 번 기록한 메모를 정리하는 실습",
+    "postId": 2723,
+    "status": "draft",
+    "slug": "organizing-duplicate-event-notes",
+    "categoryId": 12,
+    "parentCategoryId": 9,
+    "categoryIds": [
+      9,
+      12
+    ],
+    "createdAt": "2026-12-14T05:10:16.072Z"
+  },
+  {
+    "ok": true,
+    "site": 1,
+    "title": "손글씨 메모를 사진으로 보관할 때 파일 이름을 정하는 방법",
+    "postId": 2725,
+    "status": "draft",
+    "slug": "how-to-name-note-photo-files",
+    "categoryId": 23,
+    "parentCategoryId": 21,
+    "categoryIds": [
+      21,
+      23
+    ],
+    "createdAt": "2026-12-14T05:10:16.072Z"
   }
 ]

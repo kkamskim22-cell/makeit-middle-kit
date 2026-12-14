@@ -928,5 +928,35 @@
       17
     ],
     "createdAt": "2026-12-02T21:49:50.589Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "고령사회에서 이웃 관계를 유지하는 주거공간의 특징",
+    "postId": 5354,
+    "status": "draft",
+    "slug": "housing-features-for-neighborly-aging",
+    "categoryId": 63,
+    "parentCategoryId": 16,
+    "categoryIds": [
+      16,
+      63
+    ],
+    "createdAt": "2026-12-14T04:54:45.105Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "지역 역사 자료를 활용한 세대 간 이야기 나누기 활동",
+    "postId": 5356,
+    "status": "draft",
+    "slug": "intergenerational-story-sharing-local-history",
+    "categoryId": 19,
+    "parentCategoryId": 16,
+    "categoryIds": [
+      16,
+      19
+    ],
+    "createdAt": "2026-12-14T04:54:45.105Z"
   }
 ]

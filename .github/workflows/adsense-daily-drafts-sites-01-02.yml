@@ -1,7 +1,12 @@
 name: 사이트 1 매일 임시글 생성
 
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "생성할 임시글 수"
+        required: true
+        default: "2"
   schedule:
     # GitHub Actions cron은 UTC 기준입니다. 23:00 UTC = 다음 날 08:00 Asia/Seoul.
     - cron: "0 23 * * *"
@@ -36,7 +41,7 @@ jobs:
         working-directory: 99_절대_건들지마세요_프로그램파일
         run: npm ci
 
-      - name: 사이트 1 임시글 2개 생성
+      - name: 사이트 1 임시글 생성
         id: site_1
         continue-on-error: true
         working-directory: 99_절대_건들지마세요_프로그램파일
@@ -47,7 +52,7 @@ jobs:
           ADSENSE_SITE_01_URL: ${{ secrets.ADSENSE_SITE_01_URL }}
           ADSENSE_SITE_01_USER: ${{ secrets.ADSENSE_SITE_01_USER }}
           ADSENSE_SITE_01_APP_PASSWORD: ${{ secrets.ADSENSE_SITE_01_APP_PASSWORD }}
-        run: npm run adsense:create-drafts -- --site=1 --limit=2 --date-mode=now --child-category-cycle=2
+        run: npm run adsense:create-drafts -- --site=1 --limit="${{ inputs.limit || '2' }}" --date-mode=now --child-category-cycle="${{ inputs.limit || '2' }}"
 
       - name: 작성 기록 안전 저장
         if: always()

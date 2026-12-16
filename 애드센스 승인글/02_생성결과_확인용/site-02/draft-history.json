@@ -1017,7 +1017,7 @@
       4,
       5
     ],
-    "createdAt": "2026-12-15T19:44:27.739Z"
+    "createdAt": "2026-12-16T11:50:53.817Z"
   },
   {
     "ok": true,
@@ -1032,6 +1032,36 @@
       4,
       61
     ],
-    "createdAt": "2026-12-15T19:44:27.739Z"
+    "createdAt": "2026-12-16T11:50:53.817Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "성인 자녀가 부모에게 자신의 생활 변화를 알리는 적절한 대화 방식",
+    "postId": 5369,
+    "status": "draft",
+    "slug": "how-adult-children-talk-to-parents-about-life",
+    "categoryId": 54,
+    "parentCategoryId": 4,
+    "categoryIds": [
+      4,
+      54
+    ],
+    "createdAt": "2026-12-16T11:52:03.525Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "부모의 생활 편의시설 이용을 성인 자녀가 안내하는 과정",
+    "postId": 5371,
+    "status": "draft",
+    "slug": "adult-children-guide-parent-services",
+    "categoryId": 9,
+    "parentCategoryId": 8,
+    "categoryIds": [
+      8,
+      9
+    ],
+    "createdAt": "2026-12-16T11:52:03.525Z"
   }
 ]

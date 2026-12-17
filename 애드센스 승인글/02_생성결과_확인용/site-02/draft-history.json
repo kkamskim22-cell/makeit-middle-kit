@@ -1047,7 +1047,7 @@
       4,
       54
     ],
-    "createdAt": "2026-12-16T11:52:03.525Z"
+    "createdAt": "2026-12-17T06:18:51.489Z"
   },
   {
     "ok": true,
@@ -1062,6 +1062,36 @@
       8,
       9
     ],
-    "createdAt": "2026-12-16T11:52:03.525Z"
+    "createdAt": "2026-12-17T06:18:51.489Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "조부모와 손자녀가 함께 식물의 성장 과정을 관찰하며 대화하는 방법",
+    "postId": 5373,
+    "status": "draft",
+    "slug": "grandparents-grandchildren-plant-growth-observation",
+    "categoryId": 10,
+    "parentCategoryId": 8,
+    "categoryIds": [
+      8,
+      10
+    ],
+    "createdAt": "2026-12-17T06:20:10.089Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "부모와 성인 자녀가 가족의 오래된 문서와 사진을 구분해 보관하는 방법",
+    "postId": 5375,
+    "status": "draft",
+    "slug": "organize-old-family-documents-and-photos",
+    "categoryId": 11,
+    "parentCategoryId": 8,
+    "categoryIds": [
+      8,
+      11
+    ],
+    "createdAt": "2026-12-17T06:20:10.089Z"
   }
 ]

@@ -1017,7 +1017,7 @@
       13,
       16
     ],
-    "createdAt": "2026-12-18T01:58:05.630Z"
+    "createdAt": "2026-12-19T01:54:30.555Z"
   },
   {
     "ok": true,
@@ -1032,6 +1032,36 @@
       9,
       12
     ],
-    "createdAt": "2026-12-18T01:58:05.630Z"
+    "createdAt": "2026-12-19T01:54:30.555Z"
+  },
+  {
+    "ok": true,
+    "site": 1,
+    "title": "분류하기 애매한 메모를 위한 임시 보관함 운영 방법",
+    "postId": 2822,
+    "status": "draft",
+    "slug": "temporary-inbox-for-notes",
+    "categoryId": 10,
+    "parentCategoryId": 9,
+    "categoryIds": [
+      9,
+      10
+    ],
+    "createdAt": "2026-12-19T01:55:37.537Z"
+  },
+  {
+    "ok": true,
+    "site": 1,
+    "title": "프로젝트가 끝난 뒤 관련 메모를 지식 자료로 재구성하는 방법",
+    "postId": 2824,
+    "status": "draft",
+    "slug": "turn-project-notes-into-knowledge",
+    "categoryId": 11,
+    "parentCategoryId": 9,
+    "categoryIds": [
+      9,
+      11
+    ],
+    "createdAt": "2026-12-19T01:55:37.537Z"
   }
 ]

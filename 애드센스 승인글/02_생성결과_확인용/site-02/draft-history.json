@@ -1107,7 +1107,7 @@
       55,
       56
     ],
-    "createdAt": "2026-12-18T05:44:09.619Z"
+    "createdAt": "2026-12-19T05:32:25.694Z"
   },
   {
     "ok": true,
@@ -1122,6 +1122,36 @@
       55,
       62
     ],
-    "createdAt": "2026-12-18T05:44:09.619Z"
+    "createdAt": "2026-12-19T05:32:25.694Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "세대별 물건 구매 후 영수증을 보관하는 습관의 차이",
+    "postId": 5410,
+    "status": "draft",
+    "slug": "generational-receipt-keeping-habits",
+    "categoryId": 57,
+    "parentCategoryId": 55,
+    "categoryIds": [
+      55,
+      57
+    ],
+    "createdAt": "2026-12-19T05:33:37.796Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "세대가 함께하는 동네 기록 프로젝트의 진행 과정",
+    "postId": 5412,
+    "status": "draft",
+    "slug": "intergenerational-neighborhood-archive-project-process",
+    "categoryId": 17,
+    "parentCategoryId": 16,
+    "categoryIds": [
+      16,
+      17
+    ],
+    "createdAt": "2026-12-19T05:33:37.797Z"
   }
 ]

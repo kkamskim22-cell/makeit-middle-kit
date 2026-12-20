@@ -1137,7 +1137,7 @@
       55,
       57
     ],
-    "createdAt": "2026-12-19T05:33:37.796Z"
+    "createdAt": "2026-12-20T05:27:22.493Z"
   },
   {
     "ok": true,
@@ -1152,6 +1152,36 @@
       16,
       17
     ],
-    "createdAt": "2026-12-19T05:33:37.797Z"
+    "createdAt": "2026-12-20T05:27:22.493Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "세대가 함께 이용하는 공동주택 정원의 활용 방식",
+    "postId": 5414,
+    "status": "draft",
+    "slug": "shared-apartment-garden-use",
+    "categoryId": 68,
+    "parentCategoryId": 16,
+    "categoryIds": [
+      16,
+      68
+    ],
+    "createdAt": "2026-12-20T05:28:35.594Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "오래된 동네 시설의 용도 변화와 주민 생활의 관계",
+    "postId": 5416,
+    "status": "draft",
+    "slug": "changing-use-of-neighborhood-facilities",
+    "categoryId": 19,
+    "parentCategoryId": 16,
+    "categoryIds": [
+      16,
+      19
+    ],
+    "createdAt": "2026-12-20T05:28:35.594Z"
   }
 ]

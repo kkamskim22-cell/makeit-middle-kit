@@ -1047,7 +1047,7 @@
       9,
       10
     ],
-    "createdAt": "2026-12-19T01:55:37.537Z"
+    "createdAt": "2026-12-20T01:41:31.816Z"
   },
   {
     "ok": true,
@@ -1062,6 +1062,36 @@
       9,
       11
     ],
-    "createdAt": "2026-12-19T01:55:37.537Z"
+    "createdAt": "2026-12-20T01:41:31.816Z"
+  },
+  {
+    "ok": true,
+    "site": 1,
+    "title": "글의 주장에 맞는 사례를 기존 메모에서 찾는 방법",
+    "postId": 2826,
+    "status": "draft",
+    "slug": "find-supporting-examples-in-notes",
+    "categoryId": 20,
+    "parentCategoryId": 17,
+    "categoryIds": [
+      17,
+      20
+    ],
+    "createdAt": "2026-12-20T01:42:41.552Z"
+  },
+  {
+    "ok": true,
+    "site": 1,
+    "title": "다른 사람의 의견을 검토할 때 찬성과 반대 근거를 정리하는 방법",
+    "postId": 2828,
+    "status": "draft",
+    "slug": "how-to-organize-pro-and-con-arguments",
+    "categoryId": 19,
+    "parentCategoryId": 17,
+    "categoryIds": [
+      17,
+      19
+    ],
+    "createdAt": "2026-12-20T01:42:41.552Z"
   }
 ]

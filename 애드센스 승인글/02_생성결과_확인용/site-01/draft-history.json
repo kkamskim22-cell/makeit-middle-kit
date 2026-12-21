@@ -1077,7 +1077,7 @@
       17,
       20
     ],
-    "createdAt": "2026-12-20T01:42:41.552Z"
+    "createdAt": "2026-12-21T01:51:12.279Z"
   },
   {
     "ok": true,
@@ -1092,6 +1092,36 @@
       17,
       19
     ],
-    "createdAt": "2026-12-20T01:42:41.552Z"
+    "createdAt": "2026-12-21T01:51:12.279Z"
+  },
+  {
+    "ok": true,
+    "site": 1,
+    "title": "비슷한 아이디어 여러 개 중 발전시킬 대상을 선택하는 기준",
+    "postId": 2830,
+    "status": "draft",
+    "slug": "choose-best-idea-to-develop",
+    "categoryId": 18,
+    "parentCategoryId": 17,
+    "categoryIds": [
+      17,
+      18
+    ],
+    "createdAt": "2026-12-21T01:52:42.557Z"
+  },
+  {
+    "ok": true,
+    "site": 1,
+    "title": "기록 도구가 너무 많아졌을 때 핵심 도구를 선택하는 기준",
+    "postId": 2832,
+    "status": "draft",
+    "slug": "choose-core-tools-overload",
+    "categoryId": 23,
+    "parentCategoryId": 21,
+    "categoryIds": [
+      21,
+      23
+    ],
+    "createdAt": "2026-12-21T01:52:42.557Z"
   }
 ]

@@ -1167,7 +1167,7 @@
       16,
       68
     ],
-    "createdAt": "2026-12-20T05:28:35.594Z"
+    "createdAt": "2026-12-21T05:59:29.501Z"
   },
   {
     "ok": true,
@@ -1182,6 +1182,36 @@
       16,
       19
     ],
-    "createdAt": "2026-12-20T05:28:35.594Z"
+    "createdAt": "2026-12-21T05:59:29.501Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "가족의 오래된 사진과 기록을 다음 세대에 전달하는 정리 방법",
+    "postId": 5419,
+    "status": "draft",
+    "slug": "organize-family-archives-for-future-generations",
+    "categoryId": 69,
+    "parentCategoryId": 20,
+    "categoryIds": [
+      20,
+      69
+    ],
+    "createdAt": "2026-12-21T06:00:50.617Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "공동체 활동에서 세대 간 의견 차이를 조정하는 대화 원칙",
+    "postId": 5421,
+    "status": "draft",
+    "slug": "dialogue-principles-for-generational-conflict",
+    "categoryId": 22,
+    "parentCategoryId": 20,
+    "categoryIds": [
+      20,
+      22
+    ],
+    "createdAt": "2026-12-21T06:00:50.617Z"
   }
 ]

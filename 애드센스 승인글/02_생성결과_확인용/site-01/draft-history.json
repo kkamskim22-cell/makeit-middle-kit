@@ -1107,7 +1107,7 @@
       17,
       18
     ],
-    "createdAt": "2026-12-21T01:52:42.557Z"
+    "createdAt": "2026-12-23T03:06:53.758Z"
   },
   {
     "ok": true,
@@ -1122,6 +1122,21 @@
       21,
       23
     ],
-    "createdAt": "2026-12-21T01:52:42.557Z"
+    "createdAt": "2026-12-23T03:06:53.759Z"
+  },
+  {
+    "ok": true,
+    "site": 1,
+    "title": "공동 작업용 메모와 개인 메모의 접근 권한을 구분하는 방법",
+    "postId": 2834,
+    "status": "draft",
+    "slug": "separate-shared-and-private-note-access",
+    "categoryId": 22,
+    "parentCategoryId": 21,
+    "categoryIds": [
+      21,
+      22
+    ],
+    "createdAt": "2026-12-23T03:07:34.836Z"
   }
 ]

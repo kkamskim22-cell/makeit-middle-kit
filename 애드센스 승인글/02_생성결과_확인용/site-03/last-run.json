@@ -1,0 +1,20 @@
+[
+  {
+    "site": 3,
+    "title": "가을철 세계 여행지에서 색이 가장 먼저 변하는 지역은 어디일까",
+    "ok": false,
+    "error": "OpenAI API 실패: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
+  },
+  {
+    "site": 3,
+    "title": "건조 기후 세계 여행지의 계절별 기온 변화",
+    "ok": false,
+    "error": "OpenAI API 실패: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
+  },
+  {
+    "site": 3,
+    "title": "벚꽃으로 유명한 세계 여행지의 기후적 특징",
+    "ok": false,
+    "error": "OpenAI API 실패: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
+  }
+]

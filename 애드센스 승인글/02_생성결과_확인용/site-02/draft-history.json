@@ -1213,5 +1213,35 @@
       22
     ],
     "createdAt": "2026-12-25T06:40:26.713Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "고령사회에서 새로운 소통 기술이 이웃 관계에 미칠 가능성",
+    "postId": 5969,
+    "status": "draft",
+    "slug": "new-communication-tech-and-neighbor-relations-in-aging",
+    "categoryId": 70,
+    "parentCategoryId": 20,
+    "categoryIds": [
+      20,
+      70
+    ],
+    "createdAt": "2026-12-29T07:31:51.806Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "고령사회에서 가족 구성원의 성씨와 호칭을 이해하는 방식의 변화",
+    "postId": 5971,
+    "status": "draft",
+    "slug": "changing-family-name-and-honorifics",
+    "categoryId": 5,
+    "parentCategoryId": 4,
+    "categoryIds": [
+      4,
+      5
+    ],
+    "createdAt": "2026-12-29T07:31:51.806Z"
   }
 ]

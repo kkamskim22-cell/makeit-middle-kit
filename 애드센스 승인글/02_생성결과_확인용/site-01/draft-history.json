@@ -1138,5 +1138,35 @@
       22
     ],
     "createdAt": "2026-12-24T03:01:19.093Z"
+  },
+  {
+    "ok": true,
+    "site": 1,
+    "title": "기록을 다시 확인하지 않는 문제를 발견하는 월간 점검표",
+    "postId": 2852,
+    "status": "draft",
+    "slug": "monthly-review-checklist-for-records",
+    "categoryId": 24,
+    "parentCategoryId": 21,
+    "categoryIds": [
+      21,
+      24
+    ],
+    "createdAt": "2026-12-29T05:56:26.464Z"
+  },
+  {
+    "ok": true,
+    "site": 1,
+    "title": "생각의 빈틈을 발견하는 질문형 메모 작성법",
+    "postId": 2854,
+    "status": "draft",
+    "slug": "question-based-note-taking-for-spotting-gaps",
+    "categoryId": 7,
+    "parentCategoryId": 5,
+    "categoryIds": [
+      5,
+      7
+    ],
+    "createdAt": "2026-12-29T05:56:26.464Z"
   }
 ]

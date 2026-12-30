@@ -1227,7 +1227,7 @@
       20,
       70
     ],
-    "createdAt": "2026-12-29T07:31:51.806Z"
+    "createdAt": "2026-12-30T06:57:05.631Z"
   },
   {
     "ok": true,
@@ -1242,6 +1242,36 @@
       4,
       5
     ],
-    "createdAt": "2026-12-29T07:31:51.806Z"
+    "createdAt": "2026-12-30T06:57:05.631Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "부모 세대와 자녀 세대가 개인의 취향을 표현하는 방식이 다른 이유",
+    "postId": 5973,
+    "status": "draft",
+    "slug": "generational-differences-in-taste-expression",
+    "categoryId": 61,
+    "parentCategoryId": 4,
+    "categoryIds": [
+      4,
+      61
+    ],
+    "createdAt": "2026-12-30T06:58:09.925Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "고령사회에서 가족이 함께 식사할 때 대화 주제가 달라지는 이유",
+    "postId": 5975,
+    "status": "draft",
+    "slug": "why-family-mealtime-talk-changes",
+    "categoryId": 54,
+    "parentCategoryId": 4,
+    "categoryIds": [
+      4,
+      54
+    ],
+    "createdAt": "2026-12-30T06:58:09.925Z"
   }
 ]

@@ -1257,7 +1257,7 @@
       4,
       61
     ],
-    "createdAt": "2026-12-30T06:58:09.925Z"
+    "createdAt": "2026-12-31T06:59:15.418Z"
   },
   {
     "ok": true,
@@ -1272,6 +1272,36 @@
       4,
       54
     ],
-    "createdAt": "2026-12-30T06:58:09.925Z"
+    "createdAt": "2026-12-31T06:59:15.418Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "고령사회에서 부모의 외부 활동 일정을 자녀가 함께 확인하는 방식",
+    "postId": 5977,
+    "status": "draft",
+    "slug": "shared-schedule-checking-for-aging-parents",
+    "categoryId": 9,
+    "parentCategoryId": 8,
+    "categoryIds": [
+      8,
+      9
+    ],
+    "createdAt": "2026-12-31T07:00:37.717Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "고령사회에서 조부모가 손자녀에게 어린 시절의 통학 경험을 전달하는 의미",
+    "postId": 5979,
+    "status": "draft",
+    "slug": "meaning-of-grandparents-sharing-school-commutes",
+    "categoryId": 10,
+    "parentCategoryId": 8,
+    "categoryIds": [
+      8,
+      10
+    ],
+    "createdAt": "2026-12-31T07:00:37.717Z"
   }
 ]

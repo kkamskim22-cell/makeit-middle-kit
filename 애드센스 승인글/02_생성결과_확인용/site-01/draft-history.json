@@ -1212,7 +1212,7 @@
       13,
       16
     ],
-    "createdAt": "2026-12-31T03:27:00.401Z"
+    "createdAt": "2027-01-01T03:31:52.804Z"
   },
   {
     "ok": true,
@@ -1227,6 +1227,36 @@
       9,
       12
     ],
-    "createdAt": "2026-12-31T03:27:00.401Z"
+    "createdAt": "2027-01-01T03:31:52.804Z"
+  },
+  {
+    "ok": true,
+    "site": 1,
+    "title": "검색에 도움이 되지 않는 태그를 찾아내는 점검법",
+    "postId": 3170,
+    "status": "draft",
+    "slug": "check-tags-hurting-search",
+    "categoryId": 10,
+    "parentCategoryId": 9,
+    "categoryIds": [
+      9,
+      10
+    ],
+    "createdAt": "2027-01-01T03:32:56.600Z"
+  },
+  {
+    "ok": true,
+    "site": 1,
+    "title": "흩어진 메모에서 반복되는 패턴을 발견하는 비교표 만들기",
+    "postId": 3172,
+    "status": "draft",
+    "slug": "find-repeating-patterns-from-notes",
+    "categoryId": 11,
+    "parentCategoryId": 9,
+    "categoryIds": [
+      9,
+      11
+    ],
+    "createdAt": "2027-01-01T03:32:56.600Z"
   }
 ]

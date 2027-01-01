@@ -1287,7 +1287,7 @@
       8,
       9
     ],
-    "createdAt": "2026-12-31T07:00:37.717Z"
+    "createdAt": "2027-01-01T07:25:01.907Z"
   },
   {
     "ok": true,
@@ -1302,6 +1302,36 @@
       8,
       10
     ],
-    "createdAt": "2026-12-31T07:00:37.717Z"
+    "createdAt": "2027-01-01T07:25:01.907Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "고령사회에서 가족 공동공간의 청소 기준이 세대별로 달라지는 이유",
+    "postId": 5981,
+    "status": "draft",
+    "slug": "different-cleaning-standards-by-generation",
+    "categoryId": 11,
+    "parentCategoryId": 8,
+    "categoryIds": [
+      8,
+      11
+    ],
+    "createdAt": "2027-01-01T07:26:38.967Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "고령사회에서 은퇴자가 자신의 생활 목표를 계절별로 계획하는 방법",
+    "postId": 5983,
+    "status": "draft",
+    "slug": "retirement-goals-by-season",
+    "categoryId": 56,
+    "parentCategoryId": 55,
+    "categoryIds": [
+      55,
+      56
+    ],
+    "createdAt": "2027-01-01T07:26:38.967Z"
   }
 ]

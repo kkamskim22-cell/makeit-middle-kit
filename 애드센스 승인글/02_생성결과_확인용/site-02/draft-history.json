@@ -1317,7 +1317,7 @@
       8,
       11
     ],
-    "createdAt": "2027-01-01T07:26:38.967Z"
+    "createdAt": "2027-01-02T06:54:10.878Z"
   },
   {
     "ok": true,
@@ -1332,6 +1332,36 @@
       55,
       56
     ],
-    "createdAt": "2027-01-01T07:26:38.967Z"
+    "createdAt": "2027-01-02T06:54:10.878Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "고령사회에서 온라인 지도 길찾기 기능을 활용하는 방식의 세대별 차이",
+    "postId": 5985,
+    "status": "draft",
+    "slug": "generational-differences-in-map-navigation-use",
+    "categoryId": 62,
+    "parentCategoryId": 55,
+    "categoryIds": [
+      55,
+      62
+    ],
+    "createdAt": "2027-01-02T06:55:21.880Z"
+  },
+  {
+    "ok": true,
+    "site": 2,
+    "title": "고령사회에서 중장년층의 공방 체험 참여가 늘어나는 생활문화적 배경",
+    "postId": 5987,
+    "status": "draft",
+    "slug": "aging-society-craft-workshop-participation",
+    "categoryId": 57,
+    "parentCategoryId": 55,
+    "categoryIds": [
+      55,
+      57
+    ],
+    "createdAt": "2027-01-02T06:55:21.880Z"
   }
 ]
